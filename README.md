@@ -2,7 +2,7 @@
 
 **Opción elegida:** Opción 4 — Clínica / consultorio  
 **Materia:** Tópicos Avanzados de Programación · Unidad 1 (Proyecto final)  
-**Estudiante:** *[Completar con tu nombre]* · **Usuario GitHub:** *[Completar con tu usuario]*
+**Estudiante:** *[MANUEL EMILIANO BORREGO GUZMAN ]* · **Usuario GitHub:** *[Borr3x]*
 
 ---
 
