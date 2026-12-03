@@ -1,0 +1,3 @@
+# Este proyecto utiliza únicamente la biblioteca estándar de Python 3.10+
+# (tkinter, ttk, sqlite3, hashlib, csv, datetime, unittest).
+# No requiere paquetes externos para su ejecución.
